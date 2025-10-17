@@ -33,6 +33,8 @@ void merge(vector<int>& arr, int left, int mid, int right) {
         j++;
         k++;
     }
+
+    // leetcode problem 88: Merge two sorted arrays... if  merging into the first array which has enough space, start with the end of both arrays and merge backwards to avoid overwriting elements.
 }
 
 void mergeSort (vector<int>& arr, int left, int right) {
